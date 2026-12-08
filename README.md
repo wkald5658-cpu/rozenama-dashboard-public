@@ -1,2 +1,23 @@
-# rozenama-dashboard-public
-React Native merchant dashboard prototype (Expo + TypeScript) - Arabic UI
+# لوحة التاجر — تطبيق React Native
+
+نموذج أولي للوحة تحكم تجار، مبني بـ React Native + Expo + TypeScript، واجهات بالعربية.
+النسخة العامة للتجربة عبر Expo Snack.
+
+## الأقسام
+- 📊 لوحة الإحصائيات: الإيرادات، الطلبات المعلقة، رسم مبيعات الأسبوع
+- 🧾 الطلبات: عرض الحالات، تحديث حالة الطلب
+- 📦 المنتجات والمخزون مع تنبيه نفاذ المخزون
+- 👥 العملاء
+- ⚙️ الشحن، الدفع، الكوبونات، الفريق
+
+## التشغيل
+```bash
+npm install
+npm start
+```
+
+## التجربة عبر Snack
+افتح https://snack.expo.dev واعمل Import لهذا المستودع.
+
+## ملاحظات
+- البيانات تجريبية داخل `src/data/mock.ts`، وعنوان الـ API يُقرأ من EXPO_PUBLIC_API_URL.

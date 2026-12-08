@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "لوحة التاجر",
+    "slug": "rozenama-dashboard-public",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.wkald5658.rozendashboard"
+    }
+  }
+}
